@@ -7,8 +7,8 @@ Aristocrat Messenger is a Single Page Application (SPA) with a medieval theme fo
 
 * [[Project Setup]]
 * [[Architecture Overview]]
-* [[Backend]]
-* [[Frontend]]
+* [[Backend Architecture]]
+* [[Frontend Architecture]]
 * [[API Endpoints]]
 
 ## Project Goal
