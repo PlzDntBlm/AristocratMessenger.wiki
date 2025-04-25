@@ -1,5 +1,3 @@
-# Project Setup
-
 This page details how to set up and run the Aristocrat Messenger application locally.
 
 ## Prerequisites
