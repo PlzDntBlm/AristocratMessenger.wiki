@@ -1,5 +1,3 @@
-# API Endpoints
-
 This page documents the JSON API endpoints provided by the Aristocrat Messenger backend server. All endpoints are relative to the base server URL (e.g., `http://localhost:3000`).
 
 ---
