@@ -1,5 +1,3 @@
-# Frontend Architecture
-
 The frontend of Aristocrat Messenger is a Single Page Application (SPA) built using **Vanilla JavaScript (ES Modules)**. It dynamically renders the UI and interacts with the backend API without requiring full page reloads after the initial load.
 
 ## Core Principles
