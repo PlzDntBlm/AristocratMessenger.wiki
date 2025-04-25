@@ -1,5 +1,3 @@
-# The Artistocrat Messenger's Wiki
-
 This Wiki provides detailed documentation about the Aristocrat Messenger project, complementing the main [README.md](../README.md).
 It's my first ever git project with a wiki. Parts of it are generated using Gemini AI.
 
