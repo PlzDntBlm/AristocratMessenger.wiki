@@ -1,5 +1,3 @@
-# Backend Architecture
-
 The backend for Aristocrat Messenger is built using Node.js and the Express.js framework. It serves as a JSON API for the frontend Single Page Application (SPA) and handles data persistence and user authentication.
 
 ## Core Technologies
