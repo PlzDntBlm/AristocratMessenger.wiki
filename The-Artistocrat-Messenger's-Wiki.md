@@ -1,4 +1,4 @@
-This Wiki provides detailed documentation about the Aristocrat Messenger project, complementing the main [README.md](../readme.md).
+This Wiki provides detailed documentation about the Aristocrat Messenger project, complementing the main [README.md](https://github.com/PlzDntBlm/AristocratMessenger/blob/dev/readme.md).
 It's my first ever git project with a wiki. Parts of it are generated using Gemini AI.
 
 
