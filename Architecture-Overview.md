@@ -1,7 +1,3 @@
-Of course. Here is the updated **Architecture Overview** documentation.
-
----
-
 ## Architecture Overview
 
 Aristocrat Messenger is structured as a **Single Page Application (SPA)** with distinct backend and frontend responsibilities, designed for a seamless, interactive user experience without full page reloads.
