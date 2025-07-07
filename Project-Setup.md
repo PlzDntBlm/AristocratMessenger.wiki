@@ -36,14 +36,28 @@ This page details how to set up and run the Aristocrat Messenger application loc
 
       * Create a `.env` file in the project root directory.
       * Copy the following structure into `.env` and replace the placeholder values with your actual configuration:
-        ```env
-        JWT_SECRET=a_very_secret_and_long_random_string_for_jwt
-        DB_HOST=localhost
-        DB_PORT=3306
-        DB_USER=your_db_user
-        DB_PASSWORD=your_db_password
-        DB_NAME=aristocrat_messenger_db
+         ```env
+        # General Application Settings
         NODE_ENV=development
+        PORT=3000
+        JWT_SECRET=a_very_secret_and_long_random_string_for_jwt
+
+        # --- Development Environment (Local Machine) ---
+        DB_HOST=your_local_db_host
+        DB_PORT=your_local_db_port
+        DB_USER=your_local_db_user
+        DB_PASSWORD=your_local_db_password
+        DB_NAME=aristocrat_messenger_db
+        CORS_ORIGIN_DEV=http://localhost:3000
+
+        # --- Production Environment (Hosted Server) ---
+        DB_HOST_PROD=your_hosted_db_host
+        DB_PORT_PROD=your_hosted_db_port
+        DB_USER_PROD=your_hosted_db_user
+        DB_PASSWORD_PROD=your_hosted_db_password
+        DB_NAME_PROD=your_hosted_db_name
+        CORS_ORIGIN_PROD=https://your_production_app_url
+        SOCKET_URL_PROD=https://your_production_socket_url:port
         ```
 
 5.  **Database Migration and Seeding:**
